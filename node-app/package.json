@@ -1,0 +1,9 @@
+{
+  "name": "ghas-supply-chain-node",
+  "version": "1.0.0",
+  "description": "Training app with an outdated dependency for Dependabot (GH-500).",
+  "license": "MIT",
+  "dependencies": {
+    "lodash": "4.17.4"
+  }
+}

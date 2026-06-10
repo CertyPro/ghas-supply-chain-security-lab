@@ -1,0 +1,2 @@
+# Intentionally outdated for training - Dependabot will alert on this.
+requests==2.19.1
