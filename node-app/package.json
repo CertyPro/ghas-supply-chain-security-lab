@@ -4,6 +4,6 @@
   "description": "Training app with an outdated dependency for Dependabot (GH-500).",
   "license": "MIT",
   "dependencies": {
-    "lodash": "4.17.4"
+    "lodash": "4.18.1"
   }
 }
